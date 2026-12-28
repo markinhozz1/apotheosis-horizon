@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "apotheosis:block/blazing_hellshelf_top",
+    "side": "apotheosis:block/blazing_hellshelf_side"
+  }
+}

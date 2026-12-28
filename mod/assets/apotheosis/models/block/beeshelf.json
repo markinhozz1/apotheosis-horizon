@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "apotheosis:block/beeshelf_top",
+    "side": "apotheosis:block/beeshelf_side"
+  }
+}

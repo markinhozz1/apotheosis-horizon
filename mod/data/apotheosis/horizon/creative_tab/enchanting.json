@@ -1,0 +1,15 @@
+{
+  "title": "itemGroup.apotheosis.enchanting",
+  "icon": "apotheosis:draconic_endshelf",
+  "items": [
+    "apotheosis:hellshelf",
+    "apotheosis:blazing_hellshelf",
+    "apotheosis:seashelf",
+    "apotheosis:crystal_seashelf",
+    "apotheosis:endshelf",
+    "apotheosis:draconic_endshelf",
+    "apotheosis:melonshelf",
+    "apotheosis:beeshelf",
+    "apotheosis:library_of_alexandria"
+  ]
+}

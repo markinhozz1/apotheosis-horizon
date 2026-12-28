@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "BGB",
+    "MMM"
+  ],
+  "key": {
+    "M": "minecraft:melon",
+    "B": "minecraft:book",
+    "G": "minecraft:glistering_melon_slice"
+  },
+  "result": {
+    "id": "apotheosis:melonshelf",
+    "count": 1
+  }
+}

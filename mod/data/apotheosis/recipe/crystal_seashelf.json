@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ACA",
+    "CSC",
+    "ACA"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "C": "minecraft:prismarine_crystals",
+    "S": "apotheosis:seashelf"
+  },
+  "result": {
+    "id": "apotheosis:crystal_seashelf",
+    "count": 1
+  }
+}

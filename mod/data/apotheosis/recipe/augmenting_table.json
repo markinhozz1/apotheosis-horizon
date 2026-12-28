@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EAE",
+    "ONO",
+    "OOO"
+  ],
+  "key": {
+    "E": "apotheosis:arcane_sands",
+    "A": "minecraft:amethyst_shard",
+    "O": "minecraft:obsidian",
+    "N": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "apotheosis:augmenting_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:barrel",
+  "menu": "apotheosis:gem_cutting_table",
+  "properties": {
+    "hardness": 3.0,
+    "sounds": "minecraft:oak_planks",
+    "occludes": false
+  }
+}

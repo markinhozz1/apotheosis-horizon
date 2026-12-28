@@ -1,0 +1,17 @@
+[package]
+name = "apotheosis-mod"
+version = "1.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+horizon-mod-api = { path = "../../crates/horizon-mod-api" }
+apotheosis-core = { path = "../crates/apotheosis-core" }
+
+[dev-dependencies]
+horizon-mod-api = { path = "../../crates/horizon-mod-api", features = ["testing"] }
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[workspace]

@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "apotheosis:salvaging_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:simple_reforging_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:gem_cutting_table",
+      "required": false
+    },
+    {
+      "id": "apotheosis:hellshelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:blazing_hellshelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:seashelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:crystal_seashelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:endshelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:draconic_endshelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:melonshelf",
+      "required": false
+    },
+    {
+      "id": "apotheosis:beeshelf",
+      "required": false
+    }
+  ]
+}

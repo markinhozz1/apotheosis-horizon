@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RPR",
+    "SHS",
+    "RPR"
+  ],
+  "key": {
+    "R": "minecraft:blaze_rod",
+    "P": "minecraft:blaze_powder",
+    "S": "minecraft:glowstone_dust",
+    "H": "apotheosis:hellshelf"
+  },
+  "result": {
+    "id": "apotheosis:blazing_hellshelf",
+    "count": 1
+  }
+}

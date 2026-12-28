@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:bookshelf",
+  "properties": {
+    "hardness": 3.5,
+    "sounds": "minecraft:prismarine"
+  }
+}

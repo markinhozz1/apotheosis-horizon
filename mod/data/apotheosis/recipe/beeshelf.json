@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HHH",
+    "BMB",
+    "HHH"
+  ],
+  "key": {
+    "H": "minecraft:honeycomb",
+    "B": "minecraft:book",
+    "M": "minecraft:honey_bottle"
+  },
+  "result": {
+    "id": "apotheosis:beeshelf",
+    "count": 1
+  }
+}

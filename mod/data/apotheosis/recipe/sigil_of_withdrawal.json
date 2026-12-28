@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:blaze_powder",
+    "apotheosis:gem_dust"
+  ],
+  "result": {
+    "id": "apotheosis:sigil_of_withdrawal",
+    "count": 1
+  }
+}

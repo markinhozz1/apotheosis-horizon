@@ -1,0 +1,123 @@
+{
+  "render_type": "cutout",
+  "textures": {
+    "particle": "apotheosis:block/salvaging_table_side",
+    "top": "apotheosis:block/salvaging_table_top",
+    "side": "apotheosis:block/salvaging_table_side"
+  },
+  "elements": [
+    {
+      "name": "leg_nw",
+      "from": [1, 0, 1],
+      "to": [4, 10, 4],
+      "faces": {
+        "north": { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "east":  { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "south": { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "west":  { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "down":  { "uv": [1, 1, 4, 4],  "texture": "#side" }
+      }
+    },
+    {
+      "name": "leg_ne",
+      "from": [12, 0, 1],
+      "to": [15, 10, 4],
+      "faces": {
+        "north": { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "east":  { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "south": { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "west":  { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "down":  { "uv": [12, 1, 15, 4],  "texture": "#side" }
+      }
+    },
+    {
+      "name": "leg_sw",
+      "from": [1, 0, 12],
+      "to": [4, 10, 15],
+      "faces": {
+        "north": { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "east":  { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "south": { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "west":  { "uv": [1, 6, 4, 16], "texture": "#side" },
+        "down":  { "uv": [1, 12, 4, 15], "texture": "#side" }
+      }
+    },
+    {
+      "name": "leg_se",
+      "from": [12, 0, 12],
+      "to": [15, 10, 15],
+      "faces": {
+        "north": { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "east":  { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "south": { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "west":  { "uv": [12, 6, 15, 16], "texture": "#side" },
+        "down":  { "uv": [12, 12, 15, 15], "texture": "#side" }
+      }
+    },
+    {
+      "name": "lower_shelf",
+      "from": [2, 3, 2],
+      "to": [14, 5, 14],
+      "faces": {
+        "north": { "uv": [2, 11, 14, 13], "texture": "#side" },
+        "east":  { "uv": [2, 11, 14, 13], "texture": "#side" },
+        "south": { "uv": [2, 11, 14, 13], "texture": "#side" },
+        "west":  { "uv": [2, 11, 14, 13], "texture": "#side" },
+        "up":    { "uv": [2, 2, 14, 14],  "texture": "#side" },
+        "down":  { "uv": [2, 2, 14, 14],  "texture": "#side" }
+      }
+    },
+    {
+      "name": "tabletop",
+      "from": [0, 10, 0],
+      "to": [16, 14, 16],
+      "faces": {
+        "north": { "uv": [0, 2, 16, 6], "texture": "#side" },
+        "east":  { "uv": [0, 2, 16, 6], "texture": "#side" },
+        "south": { "uv": [0, 2, 16, 6], "texture": "#side" },
+        "west":  { "uv": [0, 2, 16, 6], "texture": "#side" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#top" },
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#side" }
+      }
+    },
+    {
+      "name": "salvage_plate",
+      "from": [3, 14, 3],
+      "to": [13, 15.5, 13],
+      "faces": {
+        "north": { "uv": [3, 0, 13, 2], "texture": "#side" },
+        "east":  { "uv": [3, 0, 13, 2], "texture": "#side" },
+        "south": { "uv": [3, 0, 13, 2], "texture": "#side" },
+        "west":  { "uv": [3, 0, 13, 2], "texture": "#side" },
+        "up":    { "uv": [3, 3, 13, 13], "texture": "#top" }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.625, 0.625, 0.625]
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3, 0],
+      "scale": [0.25, 0.25, 0.25]
+    },
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "thirdperson_righthand": {
+      "rotation": [75, 45, 0],
+      "translation": [0, 2.5, 0],
+      "scale": [0.375, 0.375, 0.375]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 45, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.4, 0.4, 0.4]
+    }
+  }
+}

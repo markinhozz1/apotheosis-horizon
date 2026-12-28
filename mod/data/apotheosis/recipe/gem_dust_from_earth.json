@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "apotheosis:gem_earth"
+  ],
+  "result": {
+    "id": "apotheosis:gem_dust",
+    "count": 2
+  }
+}

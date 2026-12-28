@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "BPB",
+    "EEE"
+  ],
+  "key": {
+    "E": "minecraft:end_stone_bricks",
+    "B": "minecraft:book",
+    "P": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "apotheosis:endshelf",
+    "count": 1
+  }
+}

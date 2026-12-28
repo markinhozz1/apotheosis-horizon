@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DID",
+    "P P",
+    "PPP"
+  ],
+  "key": {
+    "D": "apotheosis:gem_dust",
+    "I": "minecraft:iron_ingot",
+    "P": "minecraft:oak_planks"
+  },
+  "result": {
+    "id": "apotheosis:gem_cutting_table",
+    "count": 1
+  }
+}

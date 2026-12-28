@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "minecraft:diamond",
+    "apotheosis:gem_dust"
+  ],
+  "result": {
+    "id": "apotheosis:sigil_of_socketing",
+    "count": 1
+  }
+}

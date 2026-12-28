@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "BGB",
+    "NNN"
+  ],
+  "key": {
+    "N": "minecraft:nether_bricks",
+    "B": "minecraft:book",
+    "G": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "apotheosis:hellshelf",
+    "count": 1
+  }
+}

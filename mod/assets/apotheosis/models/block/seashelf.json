@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "apotheosis:block/seashelf_top",
+    "side": "apotheosis:block/seashelf_side"
+  }
+}

@@ -1,0 +1,10 @@
+id = "apotheosis"
+name = "Apotheosis"
+version = "1.0.0"
+description = "Complete Horizon port of Apotheosis: Adventure (affixes, 7 gems, reforging, gem cutting, augmenting), Apotheotic Bosses, Worldgen, World Tiers GUI, Enchanting (Eterna/Quanta/Arcana + Library + Anvil Overhaul), Spawner Modifiers, Potion Charms & Garden."
+authors = ["Horizon port of Apotheosis"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+ported_from = { id = "apotheosis", version = "9.2.0", license = "MIT", url = "https://github.com/Shadows-of-Fire/Apotheosis" }

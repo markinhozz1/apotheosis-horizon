@@ -1,0 +1,13 @@
+/target/
+/mod/target/
+/.horizon/
+/mod/.horizon/
+/dist/
+*.jar
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

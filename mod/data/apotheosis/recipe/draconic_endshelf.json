@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ONO",
+    "SES",
+    "ONO"
+  ],
+  "key": {
+    "O": "minecraft:crying_obsidian",
+    "N": "minecraft:ender_eye",
+    "S": "apotheosis:arcane_sands",
+    "E": "apotheosis:endshelf"
+  },
+  "result": {
+    "id": "apotheosis:draconic_endshelf",
+    "count": 1
+  }
+}

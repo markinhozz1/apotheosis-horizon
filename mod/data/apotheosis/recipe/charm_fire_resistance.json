@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "GRG",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "G": "apotheosis:gem_dust",
+    "R": "minecraft:magma_cream"
+  },
+  "result": {
+    "id": "apotheosis:charm_fire_resistance",
+    "count": 1
+  }
+}

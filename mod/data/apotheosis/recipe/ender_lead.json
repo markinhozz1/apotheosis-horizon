@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "ELE",
+    " G "
+  ],
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "L": "minecraft:lead",
+    "G": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "apotheosis:ender_lead",
+    "count": 1
+  }
+}

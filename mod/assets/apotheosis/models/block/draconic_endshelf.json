@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "apotheosis:block/draconic_endshelf_top",
+    "side": "apotheosis:block/draconic_endshelf_side"
+  }
+}

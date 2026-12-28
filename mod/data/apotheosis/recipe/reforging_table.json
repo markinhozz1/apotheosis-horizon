@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GDG",
+    "OTO",
+    "OOO"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "D": "minecraft:diamond",
+    "O": "minecraft:obsidian",
+    "T": "apotheosis:simple_reforging_table"
+  },
+  "result": {
+    "id": "apotheosis:reforging_table",
+    "count": 1
+  }
+}
