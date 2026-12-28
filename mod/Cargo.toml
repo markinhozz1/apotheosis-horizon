@@ -12,6 +12,6 @@ apotheosis-core = { path = "../crates/apotheosis-core" }
 horizon-mod-api = { path = "../../crates/horizon-mod-api", features = ["testing"] }
 
 [package.metadata.horizon]
-sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+sdk = "050b30414bdb49c022cc73e0bcdee6af25f6ea6a"
 
 [workspace]
