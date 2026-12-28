@@ -1,10 +1,49 @@
 use crate::persist::{mark_region_visited, region_was_visited};
-use apotheosis_core::{Rng, StructureKind, structure_blocks};
-use mod_api::{BlockUpdateFlags, LevelRef, ServerHost, Text};
+use apotheosis_core::{Rng, StructureKind, is_natural_terrain_block, structure_blocks};
+use mod_api::{BlockUpdateFlags, HostBlockStates, LevelRef, ServerHost, Text};
 use std::cell::Cell;
 
 thread_local! {
     static EXPLORE_TICK: Cell<u32> = const { Cell::new(0) };
+}
+
+/// Returns `true` only when every block position the structure would touch is
+/// loaded, contains no block entity, and holds air or natural terrain.
+/// This prevents world exploration structures from overwriting player builds.
+pub fn is_area_natural(
+    host: &dyn ServerHost,
+    level: LevelRef,
+    origin: [i32; 3],
+    kind: StructureKind,
+) -> bool {
+    for ([dx, dy, dz], _) in structure_blocks(kind) {
+        let pos = [origin[0] + dx, origin[1] + dy, origin[2] + dz];
+        let Some(state) = level.block_state(host, pos) else {
+            return false;
+        };
+        if host.block_entity(level, pos).is_some()
+            || host.block_states().has_block_entity(state) == Some(true)
+        {
+            return false;
+        }
+        let id = state.block().id(host);
+        if !is_natural_terrain_block(&id) {
+            return false;
+        }
+    }
+    true
+}
+
+pub fn place_structure_checked(
+    host: &mut dyn ServerHost,
+    level: LevelRef,
+    origin: [i32; 3],
+    kind: StructureKind,
+) -> usize {
+    if !is_area_natural(host, level, origin, kind) {
+        return 0;
+    }
+    place_structure(host, level, origin, kind)
 }
 
 pub fn place_structure(
@@ -78,7 +117,7 @@ pub fn tick_world_exploration(host: &mut dyn ServerHost) {
             StructureKind::BossTower => (py as i32).clamp(62, 120),
             StructureKind::RogueDungeon => 24,
         };
-        let count = place_structure(host, level, [ox, oy, oz], kind);
+        let count = place_structure_checked(host, level, [ox, oy, oz], kind);
         if count > 0 {
             let label = match kind {
                 StructureKind::BossTower => "Apotheotic Boss Tower",

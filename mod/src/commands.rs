@@ -82,7 +82,7 @@ fn info(host: &dyn ServerHost) -> String {
     let tier = load_world_tier(host);
     let prog = current_progression();
     format!(
-        "Apotheosis v1.0.0 (Full Suite: Adventure, Bosses, Worldgen, Enchanting, Spawner, Potion Charms & Garden). World tier: {} ({} bosses, {} mobs).",
+        "Apotheosis v1.0.1 (Full Suite: Adventure, Bosses, Worldgen, Enchanting, Spawner, Potion Charms & Garden). World tier: {} ({} bosses, {} mobs).",
         tier.display_name(),
         prog.bosses_killed,
         prog.mobs_killed

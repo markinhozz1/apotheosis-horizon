@@ -962,6 +962,83 @@ impl StructureKind {
     }
 }
 
+pub fn is_natural_terrain_block(block_id: &str) -> bool {
+    matches!(
+        block_id,
+        "minecraft:air"
+            | "minecraft:cave_air"
+            | "minecraft:void_air"
+            | "minecraft:water"
+            | "minecraft:lava"
+            | "minecraft:stone"
+            | "minecraft:deepslate"
+            | "minecraft:granite"
+            | "minecraft:diorite"
+            | "minecraft:andesite"
+            | "minecraft:tuff"
+            | "minecraft:calcite"
+            | "minecraft:dripstone_block"
+            | "minecraft:bedrock"
+            | "minecraft:netherrack"
+            | "minecraft:end_stone"
+            | "minecraft:basalt"
+            | "minecraft:smooth_basalt"
+            | "minecraft:blackstone"
+            | "minecraft:dirt"
+            | "minecraft:coarse_dirt"
+            | "minecraft:rooted_dirt"
+            | "minecraft:grass_block"
+            | "minecraft:podzol"
+            | "minecraft:mycelium"
+            | "minecraft:mud"
+            | "minecraft:clay"
+            | "minecraft:gravel"
+            | "minecraft:sand"
+            | "minecraft:red_sand"
+            | "minecraft:sandstone"
+            | "minecraft:red_sandstone"
+            | "minecraft:terracotta"
+            | "minecraft:snow"
+            | "minecraft:snow_block"
+            | "minecraft:ice"
+            | "minecraft:packed_ice"
+            | "minecraft:blue_ice"
+            | "minecraft:moss_block"
+            | "minecraft:short_grass"
+            | "minecraft:tall_grass"
+            | "minecraft:fern"
+            | "minecraft:large_fern"
+            | "minecraft:dead_bush"
+            | "minecraft:dandelion"
+            | "minecraft:poppy"
+            | "minecraft:seagrass"
+            | "minecraft:tall_seagrass"
+            | "minecraft:kelp"
+            | "minecraft:kelp_plant"
+            | "minecraft:brown_mushroom"
+            | "minecraft:red_mushroom"
+            | "minecraft:vine"
+            | "minecraft:glow_lichen"
+            | "minecraft:moss_carpet"
+            | "minecraft:coal_ore"
+            | "minecraft:deepslate_coal_ore"
+            | "minecraft:iron_ore"
+            | "minecraft:deepslate_iron_ore"
+            | "minecraft:copper_ore"
+            | "minecraft:deepslate_copper_ore"
+            | "minecraft:gold_ore"
+            | "minecraft:deepslate_gold_ore"
+            | "minecraft:redstone_ore"
+            | "minecraft:deepslate_redstone_ore"
+            | "minecraft:emerald_ore"
+            | "minecraft:deepslate_emerald_ore"
+            | "minecraft:lapis_ore"
+            | "minecraft:deepslate_lapis_ore"
+            | "minecraft:diamond_ore"
+            | "minecraft:deepslate_diamond_ore"
+    )
+}
+
 pub fn structure_blocks(kind: StructureKind) -> Vec<([i32; 3], &'static str)> {
     let mut blocks = Vec::new();
     match kind {
@@ -1778,5 +1855,21 @@ mod tests {
         let mut prog = WorldProgression::default();
         prog.bosses_killed = 3;
         assert!(prog.is_unlocked(WorldTier::Ascent));
+    }
+
+    #[test]
+    fn natural_terrain_rejects_builds_and_containers() {
+        assert!(is_natural_terrain_block("minecraft:air"));
+        assert!(is_natural_terrain_block("minecraft:stone"));
+        assert!(is_natural_terrain_block("minecraft:deepslate"));
+        assert!(is_natural_terrain_block("minecraft:grass_block"));
+        assert!(is_natural_terrain_block("minecraft:iron_ore"));
+        assert!(!is_natural_terrain_block("minecraft:oak_planks"));
+        assert!(!is_natural_terrain_block("minecraft:cobblestone"));
+        assert!(!is_natural_terrain_block("minecraft:stone_bricks"));
+        assert!(!is_natural_terrain_block("minecraft:chest"));
+        assert!(!is_natural_terrain_block("minecraft:barrel"));
+        assert!(!is_natural_terrain_block("minecraft:glass"));
+        assert!(!is_natural_terrain_block("apotheosis:reforging_table"));
     }
 }
